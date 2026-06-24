@@ -37,3 +37,4 @@ build/
 data/
 node_modules/
 *.log
+application-local.properties
